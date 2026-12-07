@@ -1,0 +1,27 @@
+/* The Lantern of Emberwick — page chrome. The game itself is the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b0910; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #171208;
+  border: 2px solid #4a3a22;
+  border-radius: 6px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+.hint {
+  color: #8a7a5a;
+  font-size: 13px;
+  font-style: italic;
+  margin: 10px 0 0;
+}
